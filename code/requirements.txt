@@ -1,0 +1,24 @@
+# Core data processing and web framework
+pandas>=2.0.0
+streamlit>=1.39.0
+
+# Vector database and embeddings
+qdrant-client>=1.7.0
+
+# PyTorch (compatible versions for Python 3.13)
+torch>=2.1.0,<2.5.0
+torchvision>=0.16.0,<0.20.0
+sentence-transformers>=2.2.0,<3.0.0
+
+# Google AI services
+google-generativeai>=0.3.0
+
+# Ollama for local LLM inference
+ollama>=0.1.0
+
+# Web scraping
+selenium>=4.0.0
+
+# Performance improvements
+watchdog>=3.0.0
+
